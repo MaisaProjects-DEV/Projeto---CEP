@@ -1,0 +1,81 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-image: url(./imagem/gato.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    width: 500px;
+    border-radius: 15px;
+    box-shadow:  0px 10px 25px rgba(0, 0, 43, 0.411);
+    text-align: center;
+    padding: 30px 40px;
+
+}
+
+h1{
+    margin-bottom: 20px;
+    color: rgb(105, 54, 10);
+}
+
+input[type="text"]{
+    flex: 1;
+    padding: 12px 15px;
+    font-size:  18px;
+    width: 300px;
+    border: 2px solid rgb(83, 49, 7);
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+}
+input[type="text"]:focus{
+    border-color: rgb(187, 31, 11);
+    outline: none;
+}
+
+button{
+    padding:  12px 25px;
+    font-size: 18px;
+    border: none;
+    background-color:  #6b4510;
+    color: aliceblue;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color:  #573607;
+}
+
+/* AREA DE RESULTADOS */
+
+.resultado{
+    text-align: left;
+    font-size: 18px;
+    color: #000000;
+}
+
+.resultado h2{
+    color: #6b4510;
+    margin-bottom: 12px;
+}
+
+.resultado p{
+    margin: 6px 0px;
+    color: #000000;
+}
+
+.erro{
+    font-weight: bold;
+    color: #80250e;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>rastreador</title>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Busca de CEP</h1>
+        <form id="form-cep">
+            <input type="text" id="input-cep" placeholder="Digite o CEP (somente número)" maxlength="8" pattern="\d{8}" required>
+            <!-- maxlength - limita o maximo de caracteres a ser colocado
+                pattern="\d{8}" definide que o campo deve possuir exatamente 8 caracteres -->
+                <button type="submit">Buscar</button>
+        </form>
+
+        <div id="resultado" class="resultado"> </div>
+
+    </div>
+
+    <script src="./main.js">
+        
+    </script>
+</body>
+</html>"
